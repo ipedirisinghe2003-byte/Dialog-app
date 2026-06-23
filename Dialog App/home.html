@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyDialog – Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-name">MyDialog</div>
+            <div class="brand-sub">SLT CUSTOMER PORTAL</div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="home.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                Home
+            </a>
+            <a href="packages.html" class="nav-item">
+                <i class="fas fa-gift"></i>
+                Packages
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                Usage
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-file-invoice-dollar"></i>
+                Bills &amp; Payments
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                Account Settings
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-question-circle"></i>
+                Help
+            </a>
+        </nav>
+
+        <div class="sidebar-profile">
+            <i class="fas fa-user-circle"></i>
+            Profile
+        </div>
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+
+        <!-- Top bar -->
+        <header class="top-bar">
+            <span class="page-title">Welcome back, User</span>
+            <div class="top-bar-right">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search services...">
+                </div>
+                <button class="notif-btn"><i class="fas fa-bell"></i></button>
+            </div>
+        </header>
+
+        <!-- Page content -->
+        <div class="page-content">
+            <div class="home-layout">
+
+                <!-- LEFT COLUMN -->
+                <div class="home-left">
+
+                    <!-- Balance card -->
+                    <div class="balance-card">
+                        <div class="bal-label">MAIN BALANCE</div>
+                        <div class="bal-amount">Rs. 1,204.00</div>
+                        <div class="bal-expiry">Expiry: 24 Oct 2023</div>
+                        <div class="plan-badge">
+                            <div class="pb-label">CURRENT PLAN</div>
+                            <div class="pb-name">Gold Unlimited</div>
+                        </div>
+                    </div>
+
+                    <!-- Active Packages -->
+                    <div>
+                        <div class="sec-header">
+                            <span class="sec-title">Active Packages</span>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="active-pkgs-row">
+
+                            <!-- 4G Data -->
+                            <div class="pkg-mini">
+                                <div class="pkg-mini-type">
+                                    <i class="fas fa-wifi"></i> 4G Data
+                                </div>
+                                <div class="pkg-mini-name">10GB Bundle</div>
+                                <div class="pkg-mini-desc">Valid for 30 days</div>
+                                <div class="pkg-mini-btns">
+                                    <button class="btn-manage">Manage</button>
+                                    <button class="btn-activate">Activate</button>
+                                </div>
+                            </div>
+
+                            <!-- Voice -->
+                            <div class="pkg-mini">
+                                <div class="pkg-mini-type">
+                                    <i class="fas fa-phone"></i> Voice
+                                </div>
+                                <div class="pkg-mini-name">500min Pack</div>
+                                <div class="pkg-mini-desc">Any-network usage</div>
+                                <div class="pkg-mini-btns">
+                                    <button class="btn-manage">Manage</button>
+                                    <button class="btn-activate">Activate</button>
+                                </div>
+                            </div>
+
+                            <!-- Social -->
+                            <div class="pkg-mini">
+                                <div class="pkg-mini-type">
+                                    <i class="fas fa-share-alt"></i> Social
+                                </div>
+                                <div class="pkg-mini-name">Unlimited</div>
+                                <div class="pkg-mini-desc">FB, WA, Insta, YT</div>
+                                <div class="pkg-mini-btns">
+                                    <button class="btn-manage">Manage</button>
+                                    <button class="btn-activate">Activate</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Recent Transactions -->
+                    <div class="txn-card">
+                        <div class="txn-heading">RECENT TRANSACTIONS</div>
+
+                        <div class="txn-item">
+                            <div class="txn-left">
+                                <div class="txn-ico green"><i class="fas fa-plus-circle"></i></div>
+                                <div>
+                                    <div class="txn-name">Recharge</div>
+                                    <div class="txn-date">Today, 10:45 AM</div>
+                                </div>
+                            </div>
+                            <div class="txn-amt pos">+Rs. 500.00</div>
+                        </div>
+
+                        <div class="txn-item">
+                            <div class="txn-left">
+                                <div class="txn-ico red"><i class="fas fa-shopping-cart"></i></div>
+                                <div>
+                                    <div class="txn-name">Package Purchase – Gold Unlimited</div>
+                                    <div class="txn-date">Yesterday</div>
+                                </div>
+                            </div>
+                            <div class="txn-amt neg">Rs. 1,499.00</div>
+                        </div>
+
+                        <div class="txn-item">
+                            <div class="txn-left">
+                                <div class="txn-ico blue"><i class="fas fa-file-alt"></i></div>
+                                <div>
+                                    <div class="txn-name">Bill Payment</div>
+                                    <div class="txn-date">Oct 15, 2023</div>
+                                </div>
+                            </div>
+                            <div class="txn-amt neg">Rs. 1,200.00</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="home-right">
+
+                    <!-- Quick actions 2×2 -->
+                    <div class="quick-actions">
+                        <div class="qa-btn">
+                            <i class="fas fa-bolt"></i>
+                            <span>Recharge</span>
+                        </div>
+                        <div class="qa-btn">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Buy Package</span>
+                        </div>
+                        <div class="qa-btn">
+                            <i class="fas fa-file-invoice"></i>
+                            <span>Pay Bill</span>
+                        </div>
+                        <div class="qa-btn">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>View Usage</span>
+                        </div>
+                    </div>
+
+                    <!-- Notifications -->
+                    <div class="notif-card">
+                        <div class="notif-hdr">
+                            <span class="notif-title">Notifications</span>
+                            <button class="clear-all">Clear All</button>
+                        </div>
+
+                        <!-- Package Expiry -->
+                        <div class="notif-item">
+                            <div class="notif-bar red"></div>
+                            <div class="notif-ico-wrap warn">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div>
+                                <div class="notif-type">Package Expiry</div>
+                                <div class="notif-text">Your 'Gold Unlimited' package expires in 2 days. Recharge now to stay connected.</div>
+                                <div class="notif-time">2 HOURS AGO</div>
+                            </div>
+                        </div>
+
+                        <!-- New Promotion -->
+                        <div class="notif-item">
+                            <div class="notif-bar blue"></div>
+                            <div class="notif-ico-wrap promo">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <div>
+                                <div class="notif-type">New Promotion</div>
+                                <div class="notif-text">Get 20% bonus data on your next online recharge of Rs. 1000 or more!</div>
+                                <div class="notif-time">YESTERDAY</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

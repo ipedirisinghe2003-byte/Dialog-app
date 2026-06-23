@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyDialog – Packages</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-name">MyDialog</div>
+            <div class="brand-sub">SLT CUSTOMER PORTAL</div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                Home
+            </a>
+            <a href="packages.html" class="nav-item active">
+                <i class="fas fa-gift"></i>
+                Packages
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                Usage
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-file-invoice-dollar"></i>
+                Bills &amp; Payments
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                Account Settings
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-question-circle"></i>
+                Help
+            </a>
+        </nav>
+
+        <div class="sidebar-profile">
+            <i class="fas fa-user-circle"></i>
+            Profile
+        </div>
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+
+        <!-- Top bar -->
+        <header class="top-bar">
+            <span class="page-title">Welcome back, User</span>
+            <div class="top-bar-right">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search packages...">
+                </div>
+                <button class="notif-btn"><i class="fas fa-bell"></i></button>
+            </div>
+        </header>
+
+        <!-- Page content -->
+        <div class="page-content">
+
+            <!-- Page header row: title + type tabs -->
+            <div class="pkg-page-hdr">
+                <div>
+                    <h1>Packages</h1>
+                    <p>Subscribe, renew or modify your data and voice plans.</p>
+                </div>
+                <div class="pkg-type-tabs">
+                    <button class="pkg-tab active">Data</button>
+                    <button class="pkg-tab">Voice</button>
+                    <button class="pkg-tab">SMS</button>
+                    <button class="pkg-tab">Combo</button>
+                </div>
+            </div>
+
+            <!-- Filters row -->
+            <div class="pkg-filters">
+                <div class="validity-row">
+                    <span class="validity-lbl">Validity:</span>
+                    <button class="val-btn">Daily</button>
+                    <button class="val-btn">Weekly</button>
+                    <button class="val-btn active">Monthly</button>
+                </div>
+                <div class="sort-select">
+                    Sort by Price <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+
+            <!-- Package cards -->
+            <div class="pkg-cards">
+
+                <!-- CARD 1: 20 GB Data -->
+                <div class="pkg-card">
+                    <div class="card-top">
+                        <div class="card-type-label">
+                            <i class="fas fa-wifi"></i> DATA
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-green">ACTIVE</span>
+                            <span class="badge badge-gray">5G Ready</span>
+                        </div>
+                    </div>
+
+                    <h2>20 GB</h2>
+
+                    <div class="pkg-validity-row">
+                        <i class="fas fa-clock"></i>
+                        30 Days Validity
+                    </div>
+
+                    <div class="pkg-price">Rs. 1,450.00</div>
+
+                    <ul class="pkg-feats">
+                        <li><i class="fas fa-check-circle"></i> Anytime Data</li>
+                        <li><i class="fas fa-check-circle"></i> Bonus 5GB Night Data</li>
+                        <li><i class="fas fa-check-circle"></i> Free Social Media Access</li>
+                    </ul>
+
+                    <button class="btn-outline">Modify Plan</button>
+                </div>
+
+                <!-- CARD 2: Unlimited Combo (featured) -->
+                <div class="pkg-card featured">
+                    <div class="card-top">
+                        <div class="card-type-label">
+                            <i class="fas fa-share-alt"></i> COMBO
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-dark">MOST POPULAR</span>
+                            <span class="badge badge-gray">4G/5G</span>
+                        </div>
+                    </div>
+
+                    <h2>Unlimited</h2>
+
+                    <div class="pkg-validity-row">
+                        <i class="fas fa-clock"></i>
+                        30 Days Validity
+                    </div>
+
+                    <div class="pkg-price">Rs. 2,999.00</div>
+
+                    <ul class="pkg-feats">
+                        <li><i class="fas fa-check-circle"></i> Unlimited Data (FUP applies)</li>
+                        <li><i class="fas fa-check-circle"></i> Unlimited Dialog-to-Dialog</li>
+                        <li><i class="fas fa-check-circle"></i> 1000 Any-Network SMS</li>
+                        <li><i class="fas fa-check-circle"></i> HD Streaming Enabled</li>
+                    </ul>
+
+                    <button class="btn-subscribe">Subscribe Now</button>
+                </div>
+
+                <!-- CARD 3: 500 Min Voice -->
+                <div class="pkg-card">
+                    <div class="card-top">
+                        <div class="card-type-label">
+                            <i class="fas fa-phone"></i> VOICE
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-gray">Crystal Clear</span>
+                        </div>
+                    </div>
+
+                    <h2>500 Min</h2>
+
+                    <div class="pkg-validity-row">
+                        <i class="fas fa-clock"></i>
+                        30 Days Validity
+                    </div>
+
+                    <div class="pkg-price">Rs. 499.00</div>
+
+                    <ul class="pkg-feats">
+                        <li><i class="fas fa-check-circle"></i> Any-Network Minutes</li>
+                        <li><i class="fas fa-check-circle"></i> Per Second Billing</li>
+                        <li class="strikethrough"><i class="fas fa-times-circle"></i> No Data Included</li>
+                    </ul>
+
+                    <button class="btn-outline-red">Subscribe</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
